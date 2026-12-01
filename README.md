@@ -55,3 +55,25 @@ In development.
 
 Ben Dickerman  
 Mathematics, Arizona State University
+
+## Reproducing the Analysis
+
+1. Download the repository and open it in RStudio.
+2. Install the required packages: CASdatasets, tidyverse, MASS, and Shiny.
+3. Set the working directory to the repository folder.
+4. Run the research script:
+
+```r
+source("01_data_exploration.R")
+```
+
+This generates the fitted model objects, validation results, and simulation inputs.
+
+5. Launch the interactive application:
+
+```r
+shiny::runApp()
+```
+
+CASdatasets installation instructions are available at:
+https://dutangc.github.io/CASdatasets/
