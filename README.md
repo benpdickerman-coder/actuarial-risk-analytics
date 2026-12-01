@@ -47,15 +47,6 @@ French Motor Third-Party Liability datasets (freMTPL2freq and freMTPL2sev), avai
 
 [Dataset documentation](https://dutangc.github.io/CASdatasets/reference/freMTPL.html)
 
-## Research Paper
-
-In development.
-
-## Author
-
-Ben Dickerman  
-Mathematics, Arizona State University
-
 ## Reproducing the Analysis
 
 1. Download the repository and open it in RStudio.
@@ -77,3 +68,14 @@ shiny::runApp()
 
 CASdatasets installation instructions are available at:
 https://dutangc.github.io/CASdatasets/
+
+## Research Paper
+
+In development.
+
+## Author
+
+Ben Dickerman  
+Mathematics, Arizona State University
+
+
