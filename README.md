@@ -55,5 +55,3 @@ In development.
 
 Ben Dickerman  
 Mathematics, Arizona State University
-
-This project is intended for educational and actuarial research purposes, not commercial insurance underwriting.
